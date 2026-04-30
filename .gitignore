@@ -1,0 +1,16 @@
+# Model weights
+*.pt
+
+# Video files
+*.mov
+*.mp4
+*.avi
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+*.code-workspace
